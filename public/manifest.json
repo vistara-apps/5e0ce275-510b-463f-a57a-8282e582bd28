@@ -1,0 +1,14 @@
+{
+  "name": "MintQuest NFT Curator",
+  "description": "MintQuest NFT Curator is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://5e0ce275-510b-463f-a57a-8282e582bd28.vercel.app",
+  "properties": {
+    "app": {
+      "name": "MintQuest NFT Curator",
+      "description": "MintQuest NFT Curator is a Base Mini App built with Zara.",
+      "url": "https://5e0ce275-510b-463f-a57a-8282e582bd28.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

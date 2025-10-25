@@ -10,7 +10,7 @@
     "iconUrl": "https://mintquest.app/icon.png",
     "splashImageUrl": "https://mintquest.app/splash.png",
     "splashBackgroundColor": "#0a1929",
-    "homeUrl": "https://mintquest.app",
-    "webhookUrl": "https://mintquest.app/api/webhook"
+    "homeUrl": "https://app-e582bd28-q7x2.vercel.app",
+    "webhookUrl": "https://app-e582bd28-q7x2.vercel.app/api/webhook"
   }
 }
